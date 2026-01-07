@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "start": "npx http-server -p 8000",
+    "dev": "npm run start & start http://localhost:8000"
+  }
+}
